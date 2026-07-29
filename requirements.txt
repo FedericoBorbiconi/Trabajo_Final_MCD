@@ -1,0 +1,10 @@
+# Manipulación de datos
+pandas>=2.0.0
+
+# Automatización de navegadores (Web Scraping dinámico)
+selenium>=4.10.0
+webdriver-manager>=4.0.0
+
+# Peticiones HTTP y Web Scraping estático
+requests>=2.31.0
+beautifulsoup4>=4.12.0

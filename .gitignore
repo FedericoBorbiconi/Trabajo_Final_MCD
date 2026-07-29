@@ -1,0 +1,45 @@
+# ==========================================
+# Entornos Virtuales
+# ==========================================
+venv/
+env/
+.env
+.venv/
+
+# ==========================================
+# Caché y Archivos Compilados de Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Jupyter Notebooks y Quarto
+# ==========================================
+.ipynb_checkpoints/
+*_files/
+*_cache/
+
+# ==========================================
+# Datos y Modelos (¡Muy importante no subirlos!)
+# ==========================================
+data/raw/
+data/processed/
+data/interim/
+data/external/
+*.csv
+*.xlsx
+*.parquet
+*.h5
+*.pkl
+models/
+*.joblib
+
+# ==========================================
+# Configuración de IDEs y SO
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
