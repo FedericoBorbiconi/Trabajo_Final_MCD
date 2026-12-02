@@ -28,6 +28,7 @@ data/raw/
 data/processed/
 data/interim/
 data/external/
+data/fine_tuning/
 *.csv
 *.xlsx
 *.parquet
